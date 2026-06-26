@@ -1,0 +1,91 @@
+export const LUAU_KEYWORDS = [
+  "and", "break", "continue", "do", "else", "elseif", "end", "false", "for",
+  "function", "if", "in", "local", "nil", "not", "or", "repeat", "return",
+  "then", "true", "until", "while", "type", "export",
+];
+
+export const LUAU_BUILTINS = [
+  "print", "warn", "error", "assert", "typeof", "tostring", "tonumber",
+  "pairs", "ipairs", "next", "select", "unpack", "table", "string", "math",
+  "coroutine", "pcall", "xpcall", "setmetatable", "getmetatable", "rawget",
+  "rawset", "rawequal", "rawlen", "wait", "spawn", "delay", "tick", "time",
+  "elapsedTime", "require", "script", "game", "workspace", "shared",
+];
+
+export const ROBLOX_SERVICES = [
+  "Players", "ReplicatedStorage", "ReplicatedFirst", "ServerStorage",
+  "ServerScriptService", "StarterGui", "StarterPack", "StarterPlayer",
+  "Lighting", "SoundService", "TweenService", "RunService", "UserInputService",
+  "ContextActionService", "HttpService", "MarketplaceService", "PathfindingService",
+  "CollectionService", "Debris", "Teams", "Chat", "ProximityPromptService",
+  "VirtualInputManager", "VirtualUser", "ContentProvider", "InsertService",
+  "TeleportService", "BadgeService", "DataStoreService", "MessagingService",
+];
+
+export const ROBLOX_GLOBALS = [
+  "game", "workspace", "script", "shared", "Instance", "Vector3", "Vector2",
+  "CFrame", "Color3", "UDim", "UDim2", "Enum", "Ray", "Region3", "BrickColor",
+  "Random", "DateTime", "NumberRange", "NumberSequence", "ColorSequence",
+  "PhysicalProperties", "Rect", "Faces", "Axes", "task", "typeof",
+];
+
+export const ROBLOX_INSTANCE_METHODS = [
+  "new", "FindFirstChild", "FindFirstChildOfClass", "FindFirstChildWhichIsA",
+  "WaitForChild", "GetChildren", "GetDescendants", "IsA", "Clone", "Destroy",
+  "GetPropertyChangedSignal", "GetAttribute", "SetAttribute", "GetAttributes",
+  "Connect", "Disconnect", "Fire", "InvokeServer", "FireServer", "OnClientEvent",
+  "OnServerEvent", "GetService", "GetPlayers", "GetPlayerFromCharacter",
+  "GetHumanoid", "GetMouse", "GetPartsInPart", "Raycast", "CreateTween",
+  "Play", "Stop", "Pause", "GetPropertyChangedSignal",
+];
+
+export const ROBLOX_PROPERTIES = [
+  "Name", "Parent", "ClassName", "Position", "Size", "CFrame", "Anchored",
+  "CanCollide", "Transparency", "Color", "BrickColor", "Material", "Shape",
+  "Health", "MaxHealth", "WalkSpeed", "JumpPower", "HumanoidRootPart",
+  "Character", "Team", "TeamColor", "DisplayName", "UserId", "Enabled",
+  "Visible", "Text", "TextColor3", "BackgroundColor3", "BackgroundTransparency",
+];
+
+export const ROBLOX_SNIPPETS: { label: string; insertText: string; detail: string }[] = [
+  {
+    label: "local function",
+    insertText: "local function ${1:name}(${2:args})\n\t${0}\nend",
+    detail: "Local function",
+  },
+  {
+    label: "for i",
+    insertText: "for i = ${1:1}, ${2:10} do\n\t${0}\nend",
+    detail: "Numeric for loop",
+  },
+  {
+    label: "for _, v in pairs",
+    insertText: "for ${1:_}, ${2:v} in pairs(${3:table}) do\n\t${0}\nend",
+    detail: "Pairs loop",
+  },
+  {
+    label: "if then",
+    insertText: "if ${1:condition} then\n\t${0}\nend",
+    detail: "If statement",
+  },
+  {
+    label: "GetService",
+    insertText: 'game:GetService("${1:Players}")',
+    detail: "Get Roblox service",
+  },
+  {
+    label: "LocalPlayer",
+    insertText: "game:GetService(\"Players\").LocalPlayer",
+    detail: "Local player reference",
+  },
+  {
+    label: "RemoteEvent",
+    insertText: 'Instance.new("RemoteEvent")',
+    detail: "Create RemoteEvent",
+  },
+  {
+    label: "FireServer",
+    insertText: "${1:remote}:FireServer(${0})",
+    detail: "Fire server event",
+  },
+];
